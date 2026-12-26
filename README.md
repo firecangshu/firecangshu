@@ -1,13 +1,30 @@
-# 喜气yangyang
+<p align="center">
+  <img src="assets/banner.svg" alt="喜气yangyang — 比特 ⇄ 原子 · 让生成抵达交付" width="100%" />
+</p>
 
-**`firecangshu`** · 独立研究者 / 单兵 AI 创业者  
-Independent researcher & solo AI builder — preprints, AI skills, and prototypes.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=20&duration=3200&pause=1100&color=38E1FF&center=true&vCenter=true&width=720&lines=%E6%AF%94%E7%89%B9%20%E2%87%84%20%E5%8E%9F%E5%AD%90%20%C2%B7%20%E8%AE%A9%E7%94%9F%E6%88%90%E6%8A%B5%E8%BE%BE%E4%BA%A4%E4%BB%98;%E7%8B%AC%E7%AB%8B%E7%A0%94%E7%A9%B6%E8%80%85%20%2F%20%E5%8D%95%E5%85%B5%20AI%20%E5%88%9B%E4%B8%9A%E8%80%85;%E8%AE%BA%E6%96%87%20%C2%B7%20AI%20Skills%20%C2%B7%20%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%9C%82%E7%BE%A4%20%C2%B7%20CSI%20%E6%84%9F%E7%9F%A5" alt="比特 ⇄ 原子 · 让生成抵达交付 / 独立研究者 · 单兵 AI 创业者" />
+</p>
 
-> 仓库按 4 类整理 · 更新于 2026-12-26
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25654858"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25654858-38E1FF?style=for-the-badge&labelColor=0a1a2c" alt="DOI 10.5281/zenodo.25654858" /></a>
+  <img src="https://img.shields.io/badge/LICENSE-CC--BY--4.0-FFB35C?style=for-the-badge&labelColor=0a1a2c" alt="CC-BY-4.0" />
+  <img src="https://img.shields.io/badge/ROLE-INDEPENDENT%20RESEARCHER%20%C2%B7%20SOLO%20AI%20BUILDER-8FB0C6?style=for-the-badge&labelColor=0a1a2c" alt="Independent researcher · Solo AI builder" />
+  <img src="https://komarev.com/ghpvc/?username=firecangshu&label=VISITORS&color=38E1FF&style=for-the-badge" alt="Visitors" />
+</p>
+
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub stats — 31 original works, 242 contributions, 13 stars, 169 commits" width="49%" />
+  <img src="assets/langs.svg" alt="Language DNA — HTML 61.5%, Python 18.7%, JavaScript 12.0%, TypeScript 6.2%, Vue 1.0%" width="49%" />
+</p>
+
+<p align="center">
+  <img src="assets/activity.svg" alt="Contribution activity — last 12 months" width="100%" />
+</p>
 
 ---
 
-## 论文与研究 / Papers & Research
+## 01 · 论文与研究 / Papers & Research
 
 | 仓库 | 简介 | DOI |
 | --- | --- | --- |
@@ -16,7 +33,7 @@ Independent researcher & solo AI builder — preprints, AI skills, and prototype
 | [passive-self-heating-equalizer](https://github.com/firecangshu/passive-self-heating-equalizer) | 被动自发热是天然均衡器：低温钠电串联 PACK 一致性拉平的定量刻画、能力边界与收益曲面（中英双语） | — |
 | [multimodal-llm-csi-sensing-framework](https://github.com/firecangshu/multimodal-llm-csi-sensing-framework) | 多模态大模型智能体与 WiFi CSI 感知融合的通用技术框架：从事件检测到智能决策（v1.3 立场论文） | [10.5281/zenodo.22065374](https://doi.org/10.5281/zenodo.22065374) |
 
-## AI Skills / 智能体工具
+## 02 · AI Skills / 智能体工具
 
 - [cyber-geo-pro](https://github.com/firecangshu/cyber-geo-pro) — 赛博GEO·诊断Pro：AI 搜索品牌可见度诊断 Skill 资产包
 - [ai-events-scout](https://github.com/firecangshu/ai-events-scout) — AI 赛事百晓生：全球赛事雷达 + 六维规则打标
@@ -33,7 +50,7 @@ Independent researcher & solo AI builder — preprints, AI skills, and prototype
 - [chishenme](https://github.com/firecangshu/chishenme) — 吃什么 · AI 饭点选择器（Vite + React）
 - [chishenme-web](https://github.com/firecangshu/chishenme-web) — 吃什么 · 饭点决策助手（支付宝智能体涌现奖参赛）
 
-## 参赛 / 产品 Demo
+## 03 · 参赛 / 产品 Demo
 
 - [phoenix-swarm](https://github.com/firecangshu/phoenix-swarm) — 朝凤 Phoenix Swarm：感知-决策一体化多无人机 AI 智能体系统
 - [phoenix-swarm-demo](https://github.com/firecangshu/phoenix-swarm-demo) — 朝凤 Phoenix Swarm · 数字孪生演示（六大低空场景）
@@ -49,7 +66,7 @@ Independent researcher & solo AI builder — preprints, AI skills, and prototype
 - [Ihatemonkey](https://github.com/firecangshu/Ihatemonkey) — 我恨弼马温：西游题材轻量化整理类 H5 游戏
 - [funnyhouse](https://github.com/firecangshu/funnyhouse) — 超越光锥（空仓库，占位）
 
-## Fork / 学习
+## 04 · Fork / 学习
 
 - `formal-papers*` × 10 — Lean 4 数学与计算机科学文献形式化（PaperLib）
 - 经典游戏 / 文字冒险 × 32 — Zork、2048、ScummVM、OpenRA、Space Invaders 等

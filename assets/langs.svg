@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="232" viewBox="0 0 620 232" fill="none">
+  <defs>
+    <linearGradient id="bgL" x1="0" y1="0" x2="620" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#061321"/><stop offset="1" stop-color="#081a2c"/>
+    </linearGradient>
+    <pattern id="gridL" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" stroke="#38e1ff" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="618" height="230" rx="14" fill="url(#bgL)" stroke="#1f3b55" stroke-width="1.2"/>
+  <rect x="1" y="1" width="618" height="230" rx="14" fill="url(#gridL)"/>
+  <circle cx="27" cy="29" r="3.6" fill="#38e1ff"/>
+  <text x="39" y="33.5" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="10.5" letter-spacing="2.4" fill="#38e1ff">STACK // LANGUAGE DNA</text>
+  <text x="594" y="33.5" text-anchor="end" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="10" letter-spacing="1.2" fill="#5b7b92">29 PUBLIC REPOS · 11.7 MB</text>
+  <line x1="20" y1="48" x2="600" y2="48" stroke="#1f3b55" stroke-width="1" opacity="0.75"/>
+
+  <text x="24" y="78" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif" font-size="13" font-weight="700" fill="#dcebf5">HTML</text>
+
+  <rect x="128" y="69" width="378" height="7" rx="3.5" fill="#0c1d31"/>
+
+  <rect x="128" y="69" width="378.0" height="7" rx="3.5" fill="#38e1ff"/>
+
+  <text x="594" y="78" text-anchor="end" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#8fb0c6">61.5%</text>
+
+  <text x="24" y="107" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif" font-size="13" font-weight="700" fill="#dcebf5">Python</text>
+
+  <rect x="128" y="98" width="378" height="7" rx="3.5" fill="#0c1d31"/>
+
+  <rect x="128" y="98" width="115.0" height="7" rx="3.5" fill="#55d7f0"/>
+
+  <text x="594" y="107" text-anchor="end" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#8fb0c6">18.7%</text>
+
+  <text x="24" y="136" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif" font-size="13" font-weight="700" fill="#dcebf5">JavaScript</text>
+
+  <rect x="128" y="127" width="378" height="7" rx="3.5" fill="#0c1d31"/>
+
+  <rect x="128" y="127" width="73.4" height="7" rx="3.5" fill="#72cfe0"/>
+
+  <text x="594" y="136" text-anchor="end" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#8fb0c6">12.0%</text>
+
+  <text x="24" y="165" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif" font-size="13" font-weight="700" fill="#dcebf5">TypeScript</text>
+
+  <rect x="128" y="156" width="378" height="7" rx="3.5" fill="#0c1d31"/>
+
+  <rect x="128" y="156" width="38.0" height="7" rx="3.5" fill="#9fc4c9"/>
+
+  <text x="594" y="165" text-anchor="end" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#8fb0c6">6.2%</text>
+
+  <text x="24" y="194" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif" font-size="13" font-weight="700" fill="#dcebf5">Vue</text>
+
+  <rect x="128" y="185" width="378" height="7" rx="3.5" fill="#0c1d31"/>
+
+  <rect x="128" y="185" width="6.3" height="7" rx="3.5" fill="#ffb35c"/>
+
+  <text x="594" y="194" text-anchor="end" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#8fb0c6">1.0%</text>
+
+  <line x1="20" y1="208" x2="600" y2="208" stroke="#1f3b55" stroke-width="1" opacity="0.55"/>
+  <text x="24" y="223" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei','Segoe UI',sans-serif" font-size="9.8" fill="#5b7b92">其他 CSS 0.3%  ·  TeX 0.2%  ·  Batchfile 0.1%   ·   按公开原创仓库代码字节数统计</text>
+</svg>
