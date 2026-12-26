@@ -1,4 +1,4 @@
-# 杨博 · Yang Bo
+# 喜气yangyang
 
 **`firecangshu`** · 独立研究者 / 单兵 AI 创业者  
 Independent researcher & solo AI builder — preprints, AI skills, and prototypes.
