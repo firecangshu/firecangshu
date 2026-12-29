@@ -1,7 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.v2.svg" />
-  <img src="assets/banner-light.v2.svg" alt="喜气yangyang — 比特 ⇄ 原子 · 让生成抵达交付" width="100%" />
-</picture>
+<p align="center">
+  <img src="assets/banner.v2.svg" alt="喜气yangyang — 比特 ⇄ 原子 · 让生成抵达交付" width="100%" />
+</p>
 
 <p align="center">
   <b>杨博（firecangshu）</b> · 独立研究者 / 单兵 AI 创业者<br/>
