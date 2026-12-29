@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://firecangshu.github.io/"><b>交互主页（含鼠标特效与比特/原子视角）</b></a> ·
   <a href="https://modelscope.cn/profile/firecangshu">魔搭主页</a> ·
+  <a href="https://atomgit.com/happyhouse">AtomGit · 赛博仓鼠</a> ·
   <a href="https://github.com/firecangshu?tab=repositories&type=source">原创仓库</a>
 </p>
 
